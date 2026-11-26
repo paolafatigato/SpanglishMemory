@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spanglish Memory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <main id="menu" class="screen">
+    <div class="hero">
+      <div class="fan" aria-hidden="true"><i class="card-back"></i><i class="card-back"></i><i class="card-back"></i></div>
+      <div>
+        <h1><span>Spanglish</span> Memory</h1>
+        <p class="subtitle">Trova le coppie: <b>español</b> + <b>English</b></p>
+      </div>
+    </div>
+
+    <div class="panel">
+    <section>
+      <h2>Argomento</h2>
+      <div class="options" id="optTopic"></div>
+    </section>
+
+    <section>
+      <h2>Coppie</h2>
+      <div class="options" id="optPairs"></div>
+    </section>
+
+    <section>
+      <h2>Squadre</h2>
+      <div class="options" id="optTeams"></div>
+    </section>
+    </div>
+
+    <button type="button" id="btnStart" class="big-btn">▶ Gioca</button>
+  </main>
+
+  <!-- GIOCO -->
+  <main id="game" class="screen" hidden>
+    <header>
+      <button type="button" id="btnMenu" class="tool">☰ Menu</button>
+      <div id="scores"></div>
+      <div class="tools">
+        <button type="button" id="btnSound" class="tool" aria-pressed="true">🔊 Voce</button>
+        <button type="button" id="btnRestart" class="tool">↻ Ricomincia</button>
+        <button type="button" id="btnFull" class="tool">⛶ Schermo intero</button>
+      </div>
+    </header>
+    <div id="boardArea">
+      <div id="board"></div>
+    </div>
+  </main>
+
+  <!-- COPPIA TROVATA -->
+  <div id="match" class="overlay" hidden>
+    <div class="match-box">
+      <div id="matchEmoji"></div>
+      <div class="match-words">
+        <span id="matchEs" class="t-es"></span>
+        <span>=</span>
+        <span id="matchEn" class="t-en"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINE PARTITA -->
+  <div id="end" class="overlay" hidden>
+    <div class="end-box">
+      <h2 id="endTitle"></h2>
+      <p id="endText"></p>
+      <div id="endList"></div>
+      <div class="end-buttons">
+        <button type="button" id="btnAgain" class="big-btn">↻ Rigioca</button>
+        <button type="button" id="btnEndMenu" class="big-btn secondary">☰ Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
